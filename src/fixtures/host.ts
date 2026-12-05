@@ -96,8 +96,7 @@ export function memoryHost(
 
 			return names.map(String);
 		},
-		readFile: async (filename, encoding) =>
-			String(await volume.readFile(filename, encoding)),
+		readFile: async (filename, encoding) => volume.readFile(filename, encoding),
 		readlink: async (filename) => String(await volume.readlink(filename)),
 		realpath: async (filename) => String(await volume.realpath(filename)),
 		rename: (source, destination) => volume.rename(source, destination),
