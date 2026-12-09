@@ -29,8 +29,8 @@ const envelope = Compile(
 	})
 );
 
-async function run<T extends TSchema, D>(
-	tool: ToolDefinition<T, D>,
+async function run<D>(
+	tool: ToolDefinition<TSchema, D>,
 	input: unknown,
 	context: ExtensionToolContext
 ) {
