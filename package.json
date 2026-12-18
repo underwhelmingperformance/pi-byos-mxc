@@ -72,7 +72,7 @@
 		"prettier": "3.10.3",
 		"rolldown": "1.2.16",
 		"typebox": "1.4.9",
-		"typescript": "6.0.3",
+		"typescript": "7.0.2",
 		"typescript-eslint": "8.76.0",
 		"vitest": "5.1.2"
 	},
