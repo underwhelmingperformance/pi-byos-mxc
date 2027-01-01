@@ -66,7 +66,7 @@ it('provides TCP, UDP and DNS responses with independent counters', async () => 
 		const observed = await fetch(
 			`http://127.0.0.1:${String(peer.ports.http)}/seen/${token}`
 		);
-		const counts: unknown = await observed.json();
+		const counts = await observed.json();
 
 		expect({
 			status: response.status,
